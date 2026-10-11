@@ -50,6 +50,20 @@ export const projects: Project[] = [
     growthNotes: [],
   },
   {
+    id: 'what-grade-science',
+    title: '나는 몇 학년? · 과학',
+    description: '힘과 운동, 생물, 지구와 우주까지. 과학 문제에 도전하고 내 과학 실력이 몇 학년인지 알아보세요.',
+    status: '완성',
+    tags: ['과학', '학년 테스트'],
+    firstRegisteredAt: '2026-10-11',
+    lastModifiedAt: '2026-10-11',
+    links: [
+      { label: '과학 도전', url: 'https://science.dain.fun/' },
+      { label: '소스 코드', url: 'https://github.com/Jaeho211/what-grade-science' },
+    ],
+    growthNotes: [],
+  },
+  {
     id: 'sudoku',
     title: '스도쿠',
     description: '단계별로 풀이 방법을 배우고 스도쿠 문제에 도전해 보세요. 작은 퍼즐부터 9×9 퍼즐까지 차근차근 풀어봐요.',
