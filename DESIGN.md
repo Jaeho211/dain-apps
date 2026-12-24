@@ -1,7 +1,7 @@
 # Dain's Digital Workshop
 
 ## Art direction
-Playful Editorial Workshop: a child's creations presented with the confidence of a printed art collection. Warm paper, oversized display type, a vermilion four-point star, and project-specific posters. Korean is the primary reading language; English display text is visual identity.
+Playful Editorial Workshop: a child's creations presented with the confidence of a printed art collection. Warm paper, oversized display type, the app-tile D mark, and project-specific posters. Korean is the primary reading language; English display text is visual identity.
 
 ## Composition
 Use a twelve-column staggered collection on desktop and iPad. Mobile gets full-width posters in reading order. Keep every app equally discoverable. Typography and spacing establish hierarchy; avoid nested cards, arbitrary gradients, glass effects, and identical rounded tiles.
@@ -10,7 +10,7 @@ Use a twelve-column staggered collection on desktop and iPad. Mobile gets full-w
 Math: mustard and oversized numerals. English: blue, serif letterforms, a vocabulary note. Sudoku: vermilion, cream, a real 9×9 grid. Running Smile: citron, forest green, a smile in motion. Future projects should have their own purposeful motif. Unknown projects receive a usable fallback; optional screenshots remain supported.
 
 ## App icon
-A letter D built from four poster-colored app tiles (mustard, blue, vermilion, mint) around a citron smile, on ink. Keep it flat, and keep the D inside the maskable safe zone. The favicon uses a larger, simplified D. The four-point star remains the mark in the site header.
+A letter D built from four poster-colored app tiles (mustard, blue, vermilion, mint) around a citron smile, on ink. Keep it flat, and keep the D inside the maskable safe zone. The favicon uses a larger, simplified D. The same simplified D is the mark in the site header and on the fallback poster.
 
 ## Interaction and accessibility
 Poster and text links both open the app. Source links, tags, commit dates and growth notes remain available. Use visible keyboard focus, minimum 44px link targets and reduced-motion support. Decorative poster content stays out of the accessibility tree. No motion is needed to understand or operate the page.
