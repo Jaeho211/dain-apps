@@ -28,7 +28,7 @@ export const projects: Project[] = [
     status: '완성',
     tags: ['수학', '학년 테스트'],
     firstRegisteredAt: '2026-10-03',
-    lastModifiedAt: '2026-10-04',
+    lastModifiedAt: '2026-12-24',
     links: [
       { label: '수학 도전', url: 'https://math.dain.fun/' },
       { label: '소스 코드', url: 'https://github.com/Jaeho211/what-grade' },
@@ -42,7 +42,7 @@ export const projects: Project[] = [
     status: '완성',
     tags: ['영어', '학년 테스트'],
     firstRegisteredAt: '2026-10-03',
-    lastModifiedAt: '2026-10-04',
+    lastModifiedAt: '2026-12-24',
     links: [
       { label: '영어 도전', url: 'https://english.dain.fun/' },
       { label: '소스 코드', url: 'https://github.com/Jaeho211/what-grade-english' },
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     status: '완성',
     tags: ['과학', '학년 테스트'],
     firstRegisteredAt: '2026-10-11',
-    lastModifiedAt: '2026-10-11',
+    lastModifiedAt: '2026-12-24',
     links: [
       { label: '과학 도전', url: 'https://science.dain.fun/' },
       { label: '소스 코드', url: 'https://github.com/Jaeho211/what-grade-science' },
@@ -70,7 +70,7 @@ export const projects: Project[] = [
     status: '완성',
     tags: ['퍼즐', '스도쿠', '단계별 학습'],
     firstRegisteredAt: '2026-10-04',
-    lastModifiedAt: '2026-10-04',
+    lastModifiedAt: '2026-12-24',
     links: [
       { label: '스도쿠 시작', url: 'https://sudoku.dain.fun/' },
       { label: '소스 코드', url: 'https://github.com/Jaeho211/sudoku' },
@@ -84,7 +84,7 @@ export const projects: Project[] = [
     status: '완성',
     tags: ['첫 번째 앱', '게임'],
     firstRegisteredAt: '2025-06-04',
-    lastModifiedAt: '2025-06-16',
+    lastModifiedAt: '2026-12-24',
     links: [
       { label: '게임 플레이', url: 'https://runningsmile.netlify.app/' },
       { label: '소스 코드', url: 'https://github.com/Jaeho211/runningsmile' },

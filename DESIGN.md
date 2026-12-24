@@ -10,7 +10,7 @@ Use a twelve-column staggered collection on desktop and iPad. Mobile gets full-w
 Math: mustard and oversized numerals. English: blue, serif letterforms, a vocabulary note. Sudoku: vermilion, cream, a real 9×9 grid. Running Smile: citron, forest green, a smile in motion. Future projects should have their own purposeful motif. Unknown projects receive a usable fallback; optional screenshots remain supported.
 
 ## App icon
-A letter D built from four poster-colored app tiles (mustard, blue, vermilion, mint) around a citron smile, on ink. Keep it flat, and keep the D inside the maskable safe zone. The favicon uses a larger, simplified D. The same simplified D is the mark in the site header and on the fallback poster.
+A letter D built from four poster-colored app tiles (mustard, blue, vermilion, mint) around a citron smile, on ink. Keep it flat, and keep the D inside the maskable safe zone. The favicon uses a larger, simplified D. The same simplified D is the mark in the site header and on the fallback poster. Each app's own icon uses the same flat tiles on its poster color: operators for math, a speech bubble for English, a flask for science, a 3×3 grid for Sudoku, and the running blue player for Running Smile. The citron smile sits at the center, except on Running Smile, where the player smiles.
 
 ## Interaction and accessibility
 Poster and text links both open the app. Source links, tags, commit dates and growth notes remain available. Use visible keyboard focus, minimum 44px link targets and reduced-motion support. Decorative poster content stays out of the accessibility tree. No motion is needed to understand or operate the page.
