@@ -45,6 +45,9 @@ npm run preview
 - `src/data/projects.ts`: 타입과 앱 데이터
 - `src/styles/global.css`: 반응형 디자인
 - `public/projects/`: 앱 스크린샷
+- `public/favicon.svg`: 브라우저 탭 아이콘 (작은 크기용으로 단순화)
+- `public/manifest.webmanifest`, `public/icons/`: 홈 화면에 추가할 때 쓰는 이름과 아이콘
+- `design/app-icon.svg`: 앱 아이콘 원본. 수정한 뒤 `sh design/export-icons.sh`를 실행하면 `public/icons/`의 PNG를 다시 만듭니다(`rsvg-convert` 필요).
 - `.github/workflows/deploy.yml`: 검사·빌드·GitHub Pages 배포
 
 ## 배포

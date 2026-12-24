@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Full-bleed master. The D stays inside the maskable safe zone (radius 204.8). -->
+  <rect width="512" height="512" fill="#292b25"/>
+  <path d="M130 106H248V248H106V130A24 24 0 0 1 130 106Z" fill="#eec34a"/>
+  <path d="M264 106C349 106 410 166 410 248H264Z" fill="#cbd7ec"/>
+  <path d="M106 264H248V406H130A24 24 0 0 1 106 382Z" fill="#df4e2f"/>
+  <path d="M264 264H410C410 346 349 406 264 406Z" fill="#abd9cd"/>
+  <circle cx="256" cy="256" r="90" fill="#292b25"/>
+  <circle cx="256" cy="256" r="74" fill="#e1ef79"/>
+  <g fill="#334b38">
+    <ellipse cx="231" cy="238" rx="10" ry="15"/>
+    <ellipse cx="281" cy="238" rx="10" ry="15"/>
+  </g>
+  <path d="M217 268Q256 316 295 268" fill="none" stroke="#334b38" stroke-width="14" stroke-linecap="round"/>
+</svg>
